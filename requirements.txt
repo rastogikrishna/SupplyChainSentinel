@@ -1,0 +1,18 @@
+# Python packages for SupplyChain Sentinel (Python 3.10 or newer)
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+xgboost>=2.0            # one of the six compared models
+joblib>=1.3
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42.0      # needed by PyMySQL for MySQL 8 passwords
+python-dotenv>=1.0
+python-multipart>=0.0.9
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27             # FastAPI test client + calls to the optional language model
+pytest>=8.0             # automated tests (tests/)
+# Optional: the official SHAP library, only to cross-check our built-in SHAP values
+# shap>=0.45

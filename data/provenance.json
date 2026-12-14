@@ -1,0 +1,277 @@
+{
+  "generated_at": "2026-12-08 10:04 UTC",
+  "files": [
+    {
+      "path": "data/raw/DataCoSupplyChainDataset.csv",
+      "kind": "REAL",
+      "sha256": "fa6d022ed437155e1a2f0378710602848703c8a7f203f7ff5d77805bf8480aa6",
+      "bytes": 95910149,
+      "rows": 180519,
+      "columns": 53,
+      "download_date": "CONFIRM - not recorded yet",
+      "name": "DataCo Smart Supply Chain for Big Data Analysis",
+      "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6",
+      "doi": "10.17632/8gx2fvg2k6.5",
+      "citation": "Constante, F., Silva, F., Pereira, A. (2019). DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS. Mendeley Data, V5.",
+      "licence": "CC BY 4.0",
+      "version": "V5 (CONFIRM against the Mendeley page)",
+      "task": "Shipment-delay prediction",
+      "target": "Late_delivery_risk -> is_late (actual shipping days > scheduled days)",
+      "limitations": [
+        "Public teaching dataset; company is not identified.",
+        "Every First Class order is late and actual shipping days look evenly spread within each mode - possible dataset artefacts."
+      ]
+    },
+    {
+      "path": "data/raw/DescriptionDataCoSupplyChain.csv",
+      "kind": "REAL",
+      "sha256": "9828e34669bd6d77e3b4463364cc44a5d52446b5e246fc258758cfe592566c4b",
+      "bytes": 3444,
+      "rows": 52,
+      "columns": 2,
+      "download_date": "CONFIRM - not recorded yet",
+      "name": "DataCo Smart Supply Chain for Big Data Analysis",
+      "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6",
+      "doi": "10.17632/8gx2fvg2k6.5",
+      "citation": "Constante, F., Silva, F., Pereira, A. (2019). DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS. Mendeley Data, V5.",
+      "licence": "CC BY 4.0",
+      "version": "V5 (CONFIRM against the Mendeley page)",
+      "task": "Shipment-delay prediction",
+      "target": "Late_delivery_risk -> is_late (actual shipping days > scheduled days)",
+      "limitations": [
+        "Public teaching dataset; company is not identified.",
+        "Every First Class order is late and actual shipping days look evenly spread within each mode - possible dataset artefacts."
+      ]
+    },
+    {
+      "path": "data/raw/m5/calendar.csv",
+      "kind": "REAL",
+      "sha256": "d12b5914ef03e66649adf5dd9e996e6602251c22b7a6af8f1f7e3aa12f8860f5",
+      "bytes": 103469,
+      "rows": 1969,
+      "columns": 14,
+      "download_date": "2026-12-05",
+      "name": "M5 Forecasting - Accuracy (Walmart)",
+      "source_url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data",
+      "doi": null,
+      "citation": "Makridakis, S., Spiliotis, E., Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. International Journal of Forecasting 38(4).",
+      "licence": "Kaggle competition data - CONFIRM the competition rules allow your intended use",
+      "version": "CONFIRM (file names list the evaluation/validation release)",
+      "task": "Product-demand forecasting and potential shortage risk under stated stock assumptions",
+      "target": "Daily unit sales per item and store",
+      "limitations": [
+        "No stock-on-hand, deliveries or stock-out labels.",
+        "Zero sales may hide unrecorded stock-outs."
+      ]
+    },
+    {
+      "path": "data/raw/m5/sales_train_evaluation.csv",
+      "kind": "REAL",
+      "sha256": "4b4a47c44c38380d2a9168216fea8c9ff2f31b1ddb772f8a0995952a038b8aa0",
+      "bytes": 121736518,
+      "rows": 30490,
+      "columns": 1947,
+      "download_date": "2026-12-05",
+      "name": "M5 Forecasting - Accuracy (Walmart)",
+      "source_url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data",
+      "doi": null,
+      "citation": "Makridakis, S., Spiliotis, E., Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. International Journal of Forecasting 38(4).",
+      "licence": "Kaggle competition data - CONFIRM the competition rules allow your intended use",
+      "version": "CONFIRM (file names list the evaluation/validation release)",
+      "task": "Product-demand forecasting and potential shortage risk under stated stock assumptions",
+      "target": "Daily unit sales per item and store",
+      "limitations": [
+        "No stock-on-hand, deliveries or stock-out labels.",
+        "Zero sales may hide unrecorded stock-outs."
+      ]
+    },
+    {
+      "path": "data/raw/m5/sell_prices.csv",
+      "kind": "REAL",
+      "sha256": "9da3ad1f8b8ccacdbdc70612191dd375ec24a4ac6625c24b75b3bc60b0bed2ef",
+      "bytes": 203395785,
+      "rows": 6841121,
+      "columns": 4,
+      "download_date": "2026-12-05",
+      "name": "M5 Forecasting - Accuracy (Walmart)",
+      "source_url": "https://www.kaggle.com/competitions/m5-forecasting-accuracy/data",
+      "doi": null,
+      "citation": "Makridakis, S., Spiliotis, E., Assimakopoulos, V. (2022). M5 accuracy competition: Results, findings, and conclusions. International Journal of Forecasting 38(4).",
+      "licence": "Kaggle competition data - CONFIRM the competition rules allow your intended use",
+      "version": "CONFIRM (file names list the evaluation/validation release)",
+      "task": "Product-demand forecasting and potential shortage risk under stated stock assumptions",
+      "target": "Daily unit sales per item and store",
+      "limitations": [
+        "No stock-on-hand, deliveries or stock-out labels.",
+        "Zero sales may hide unrecorded stock-outs."
+      ]
+    },
+    {
+      "path": "data/raw/olist/olist_customers_dataset.csv",
+      "kind": "REAL",
+      "sha256": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+      "bytes": 9033957,
+      "rows": 99441,
+      "columns": 5,
+      "download_date": "2026-12-05",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "doi": null,
+      "citation": "Olist (2018). Brazilian E-Commerce Public Dataset by Olist. Kaggle.",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)",
+      "version": "CONFIRM (Kaggle dataset version and download date)",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "target": "Seller shipment late: order_delivered_carrier_date > shipping_limit_date",
+      "limitations": [
+        "One Brazilian marketplace, 2016-2018; sellers are SMEs.",
+        "Multi-seller orders excluded; sellers anonymised."
+      ]
+    },
+    {
+      "path": "data/raw/olist/olist_order_items_dataset.csv",
+      "kind": "REAL",
+      "sha256": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+      "bytes": 15438671,
+      "rows": 112650,
+      "columns": 7,
+      "download_date": "2026-12-05",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "doi": null,
+      "citation": "Olist (2018). Brazilian E-Commerce Public Dataset by Olist. Kaggle.",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)",
+      "version": "CONFIRM (Kaggle dataset version and download date)",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "target": "Seller shipment late: order_delivered_carrier_date > shipping_limit_date",
+      "limitations": [
+        "One Brazilian marketplace, 2016-2018; sellers are SMEs.",
+        "Multi-seller orders excluded; sellers anonymised."
+      ]
+    },
+    {
+      "path": "data/raw/olist/olist_orders_dataset.csv",
+      "kind": "REAL",
+      "sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+      "bytes": 17654914,
+      "rows": 99441,
+      "columns": 8,
+      "download_date": "2026-12-05",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "doi": null,
+      "citation": "Olist (2018). Brazilian E-Commerce Public Dataset by Olist. Kaggle.",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)",
+      "version": "CONFIRM (Kaggle dataset version and download date)",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "target": "Seller shipment late: order_delivered_carrier_date > shipping_limit_date",
+      "limitations": [
+        "One Brazilian marketplace, 2016-2018; sellers are SMEs.",
+        "Multi-seller orders excluded; sellers anonymised."
+      ]
+    },
+    {
+      "path": "data/raw/olist/olist_products_dataset.csv",
+      "kind": "REAL",
+      "sha256": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+      "bytes": 2379446,
+      "rows": 32951,
+      "columns": 9,
+      "download_date": "2026-12-05",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "doi": null,
+      "citation": "Olist (2018). Brazilian E-Commerce Public Dataset by Olist. Kaggle.",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)",
+      "version": "CONFIRM (Kaggle dataset version and download date)",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "target": "Seller shipment late: order_delivered_carrier_date > shipping_limit_date",
+      "limitations": [
+        "One Brazilian marketplace, 2016-2018; sellers are SMEs.",
+        "Multi-seller orders excluded; sellers anonymised."
+      ]
+    },
+    {
+      "path": "data/raw/olist/olist_sellers_dataset.csv",
+      "kind": "REAL",
+      "sha256": "1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e",
+      "bytes": 174703,
+      "rows": 3095,
+      "columns": 4,
+      "download_date": "2026-12-05",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "doi": null,
+      "citation": "Olist (2018). Brazilian E-Commerce Public Dataset by Olist. Kaggle.",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)",
+      "version": "CONFIRM (Kaggle dataset version and download date)",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "target": "Seller shipment late: order_delivered_carrier_date > shipping_limit_date",
+      "limitations": [
+        "One Brazilian marketplace, 2016-2018; sellers are SMEs.",
+        "Multi-seller orders excluded; sellers anonymised."
+      ]
+    },
+    {
+      "path": "data/raw/olist/product_category_name_translation.csv",
+      "kind": "REAL",
+      "sha256": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278",
+      "bytes": 2613,
+      "rows": 71,
+      "columns": 2,
+      "download_date": "2026-12-05",
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "source_url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+      "doi": null,
+      "citation": "Olist (2018). Brazilian E-Commerce Public Dataset by Olist. Kaggle.",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)",
+      "version": "CONFIRM (Kaggle dataset version and download date)",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "target": "Seller shipment late: order_delivered_carrier_date > shipping_limit_date",
+      "limitations": [
+        "One Brazilian marketplace, 2016-2018; sellers are SMEs.",
+        "Multi-seller orders excluded; sellers anonymised."
+      ]
+    },
+    {
+      "path": "data/processed/shipments_sample.csv",
+      "kind": "DERIVED",
+      "sha256": "593b0e755cfc5ae2d88f881719b71a5d4ff89f037d58c52603a528fe5cc0b497",
+      "bytes": 1271660,
+      "rows": 10000,
+      "columns": 16,
+      "download_date": "CONFIRM - not recorded yet",
+      "name": "DataCo Smart Supply Chain for Big Data Analysis",
+      "source_url": "https://data.mendeley.com/datasets/8gx2fvg2k6",
+      "doi": "10.17632/8gx2fvg2k6.5",
+      "citation": "Constante, F., Silva, F., Pereira, A. (2019). DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS. Mendeley Data, V5.",
+      "licence": "CC BY 4.0",
+      "version": "V5 (CONFIRM against the Mendeley page)",
+      "task": "Shipment-delay prediction",
+      "target": "Late_delivery_risk -> is_late (actual shipping days > scheduled days)",
+      "limitations": [
+        "Public teaching dataset; company is not identified.",
+        "Every First Class order is late and actual shipping days look evenly spread within each mode - possible dataset artefacts."
+      ],
+      "derived_by": "python/prepare_shipments.py (one row per order, cancelled removed, random sample of 10,000, seed 42)"
+    }
+  ],
+  "rule": "Only REAL and DERIVED files are used for training, testing and baseline results.",
+  "modules": {
+    "dataco": {
+      "name": "DataCo Smart Supply Chain for Big Data Analysis",
+      "task": "Shipment-delay prediction",
+      "licence": "CC BY 4.0"
+    },
+    "m5": {
+      "name": "M5 Forecasting - Accuracy (Walmart)",
+      "task": "Product-demand forecasting and potential shortage risk under stated stock assumptions",
+      "licence": "Kaggle competition data - CONFIRM the competition rules allow your intended use"
+    },
+    "olist": {
+      "name": "Brazilian E-Commerce Public Dataset by Olist",
+      "task": "Supplier (seller) shipping reliability and seller-delay prediction",
+      "licence": "CC BY-NC-SA 4.0 (CONFIRM on the Kaggle page)"
+    }
+  },
+  "not_linked": "The three datasets come from different organisations. They share no company, product, supplier or order identifiers and are never joined."
+}

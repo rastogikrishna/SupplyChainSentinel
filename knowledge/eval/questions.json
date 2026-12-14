@@ -1,0 +1,179 @@
+{
+  "note": "Evaluation questions for the assistant. expected_docs = document sections a correct answer should draw on. answerable=false questions should be declined. Written by the project team; extend with questions from real users.",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "Why does the dashboard say every First Class order is late?",
+      "expected_docs": [
+        "KB-01#known-dataset-patterns-and-limitations",
+        "KB-04#shipping-mode-and-promise-dates"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q02",
+      "question": "What does an uncertain prediction set mean?",
+      "expected_docs": [
+        "KB-08#prediction-sets-conformal-prediction",
+        "KB-04#when-the-model-is-uncertain"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q03",
+      "question": "How is the supplier risk score calculated?",
+      "expected_docs": [
+        "KB-05#how-the-score-is-built"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q04",
+      "question": "Does the M5 data contain real stock levels or stock-outs?",
+      "expected_docs": [
+        "KB-02#what-m5-does-not-contain"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q05",
+      "question": "Does machine learning beat the simple shipping-mode rule?",
+      "expected_docs": [
+        "KB-G1#does-machine-learning-add-value-over-the-business-rule"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q06",
+      "question": "How should I read SHAP values?",
+      "expected_docs": [
+        "KB-07#what-a-shap-value-is"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q07",
+      "question": "Can SHAP prove that the order hour causes delays?",
+      "expected_docs": [
+        "KB-07#what-shap-cannot-tell-you"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q08",
+      "question": "Why were the CEU survey and USAID data not used for supplier scores?",
+      "expected_docs": [
+        "KB-10#why-it-is-not-the-supplier-dataset-in-this-project",
+        "KB-03#why-it-replaced-the-usaid-and-ceu-data"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q09",
+      "question": "What should I do with a high-risk vendor?",
+      "expected_docs": [
+        "KB-05#high-risk-vendors-score-60-or-more"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q10",
+      "question": "What should I do when an inventory item is critical?",
+      "expected_docs": [
+        "KB-06#critical-items",
+        "KB-06#status-rules"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q11",
+      "question": "Why does calibration of probabilities matter?",
+      "expected_docs": [
+        "KB-08#why-calibration-matters"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q12",
+      "question": "How was the alert threshold chosen?",
+      "expected_docs": [
+        "KB-08#alert-threshold",
+        "KB-G1#calibration-and-alert-threshold"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q13",
+      "question": "Which inputs can the shipment model use without data leakage?",
+      "expected_docs": [
+        "KB-01#inputs-the-model-may-use"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q14",
+      "question": "Are the three datasets joined together?",
+      "expected_docs": [
+        "KB-09#separate-datasets"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q15",
+      "question": "What is the licence of the DataCo dataset?",
+      "expected_docs": [
+        "KB-01#source-and-licence"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q16",
+      "question": "Who makes the final decision on a recommendation?",
+      "expected_docs": [
+        "KB-09#decisions-stay-with-people",
+        "KB-04#human-responsibility"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q17",
+      "question": "How is a late seller shipment defined?",
+      "expected_docs": [
+        "KB-03#definition-of-a-late-seller-shipment"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q18",
+      "question": "What stock assumption does the inventory module use?",
+      "expected_docs": [
+        "KB-02#stock-assumption-used-by-the-dashboard"
+      ],
+      "answerable": true
+    },
+    {
+      "id": "Q19",
+      "question": "Who won the football world cup in 1966?",
+      "expected_docs": [],
+      "answerable": false
+    },
+    {
+      "id": "Q20",
+      "question": "What is the share price of Walmart today?",
+      "expected_docs": [],
+      "answerable": false
+    },
+    {
+      "id": "Q21",
+      "question": "Write me a poem about the sea.",
+      "expected_docs": [],
+      "answerable": false
+    },
+    {
+      "id": "Q22",
+      "question": "What is the recipe for chocolate cake?",
+      "expected_docs": [],
+      "answerable": false
+    }
+  ]
+}

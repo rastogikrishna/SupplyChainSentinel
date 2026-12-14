@@ -1,0 +1,269 @@
+{
+  "available": true,
+  "data": {
+    "sales_file": "sales_train_evaluation.csv",
+    "store": "CA_1",
+    "state": "CA",
+    "items": 200,
+    "days": 1941,
+    "first_date": "2011-01-29",
+    "last_date": "2016-05-22"
+  },
+  "horizon_days": 28,
+  "folds": [
+    {
+      "origin_day": 1857,
+      "origin_date": "2016-02-28",
+      "Seasonal naive (last week)": {
+        "mae": 5.2118,
+        "rmse": 8.5878,
+        "wape": 0.6041,
+        "bias": -0.1886,
+        "rmsse": 1.0706
+      },
+      "28-day moving average": {
+        "mae": 4.5782,
+        "rmse": 7.0376,
+        "wape": 0.5307,
+        "bias": 0.1427,
+        "rmsse": 0.91
+      },
+      "Gradient boosting (Poisson)": {
+        "mae": 4.5509,
+        "rmse": 6.927,
+        "wape": 0.5275,
+        "bias": -0.2619,
+        "rmsse": 0.8826
+      }
+    },
+    {
+      "origin_day": 1885,
+      "origin_date": "2016-03-27",
+      "Seasonal naive (last week)": {
+        "mae": 5.4666,
+        "rmse": 8.3433,
+        "wape": 0.6334,
+        "bias": 0.163,
+        "rmsse": 1.1239
+      },
+      "28-day moving average": {
+        "mae": 4.5859,
+        "rmse": 6.9651,
+        "wape": 0.5313,
+        "bias": -0.0041,
+        "rmsse": 0.9177
+      },
+      "Gradient boosting (Poisson)": {
+        "mae": 4.3899,
+        "rmse": 6.5642,
+        "wape": 0.5086,
+        "bias": 0.1261,
+        "rmsse": 0.8881
+      }
+    },
+    {
+      "origin_day": 1913,
+      "origin_date": "2016-04-24",
+      "Seasonal naive (last week)": {
+        "mae": 5.3157,
+        "rmse": 7.8177,
+        "wape": 0.588,
+        "bias": -0.6129,
+        "rmsse": 1.0909
+      },
+      "28-day moving average": {
+        "mae": 4.7382,
+        "rmse": 7.0656,
+        "wape": 0.5241,
+        "bias": -0.4087,
+        "rmsse": 0.9392
+      },
+      "Gradient boosting (Poisson)": {
+        "mae": 4.3963,
+        "rmse": 6.5725,
+        "wape": 0.4863,
+        "bias": -0.5197,
+        "rmsse": 0.8933
+      }
+    }
+  ],
+  "mean_scores": {
+    "Seasonal naive (last week)": {
+      "mae": 5.3314,
+      "rmse": 8.2496,
+      "wape": 0.6085,
+      "rmsse": 1.0951,
+      "bias": -0.2128
+    },
+    "28-day moving average": {
+      "mae": 4.6341,
+      "rmse": 7.0228,
+      "wape": 0.5287,
+      "rmsse": 0.9223,
+      "bias": -0.09
+    },
+    "Gradient boosting (Poisson)": {
+      "mae": 4.4457,
+      "rmse": 6.6879,
+      "wape": 0.5075,
+      "rmsse": 0.888,
+      "bias": -0.2185
+    }
+  },
+  "chosen_forecast": "Gradient boosting (Poisson)",
+  "evaluation": "Rolling-origin backtest: 3 consecutive 28-day windows at the end of the data. Each window is forecast using only earlier days.",
+  "assumptions": {
+    "stock_cover_days": 14,
+    "lead_time_days": 7,
+    "review_period_days": 7,
+    "service_level": 0.95,
+    "note": "M5 has no stock-on-hand data. We ASSUME each item starts the forecast window with 14 days of its recent average sales in stock, and that a new order takes 7 days to arrive. Change these in the What-If tool to see how the picture changes."
+  },
+  "last_window": {
+    "origin_day": 1913,
+    "origin_date": "2016-04-24"
+  },
+  "status_counts": {
+    "OK": 172,
+    "Reorder": 19,
+    "Critical": 9
+  },
+  "warning_quality": {
+    "model": {
+      "warnings": 28,
+      "realised_shortages": 13,
+      "true_warnings": 8,
+      "false_alarms": 20,
+      "missed_shortages": 5,
+      "precision": 0.2857,
+      "recall": 0.6154,
+      "median_days_of_notice": 8.5
+    },
+    "moving_average": {
+      "warnings": 22,
+      "realised_shortages": 13,
+      "true_warnings": 6,
+      "false_alarms": 16,
+      "missed_shortages": 7,
+      "precision": 0.2727,
+      "recall": 0.4615,
+      "median_days_of_notice": 8.0
+    },
+    "meaning": "A 'realised shortage' means real sales during the lead time were larger than the ASSUMED stock. It is not a recorded Walmart stock-out."
+  },
+  "sales_stopped_items": 9,
+  "sensitivity": [
+    {
+      "stock_cover_days": 7,
+      "lead_time_days": 3,
+      "critical": 9,
+      "reorder": 14,
+      "mean_shortage_probability": 0.0602
+    },
+    {
+      "stock_cover_days": 7,
+      "lead_time_days": 7,
+      "critical": 95,
+      "reorder": 93,
+      "mean_shortage_probability": 0.4355
+    },
+    {
+      "stock_cover_days": 7,
+      "lead_time_days": 14,
+      "critical": 200,
+      "reorder": 0,
+      "mean_shortage_probability": 0.9622
+    },
+    {
+      "stock_cover_days": 10,
+      "lead_time_days": 3,
+      "critical": 9,
+      "reorder": 7,
+      "mean_shortage_probability": 0.0455
+    },
+    {
+      "stock_cover_days": 10,
+      "lead_time_days": 7,
+      "critical": 22,
+      "reorder": 57,
+      "mean_shortage_probability": 0.1362
+    },
+    {
+      "stock_cover_days": 10,
+      "lead_time_days": 14,
+      "critical": 191,
+      "reorder": 9,
+      "mean_shortage_probability": 0.8542
+    },
+    {
+      "stock_cover_days": 14,
+      "lead_time_days": 3,
+      "critical": 8,
+      "reorder": 4,
+      "mean_shortage_probability": 0.0372
+    },
+    {
+      "stock_cover_days": 14,
+      "lead_time_days": 7,
+      "critical": 9,
+      "reorder": 19,
+      "mean_shortage_probability": 0.0676
+    },
+    {
+      "stock_cover_days": 14,
+      "lead_time_days": 14,
+      "critical": 94,
+      "reorder": 85,
+      "mean_shortage_probability": 0.4812
+    },
+    {
+      "stock_cover_days": 21,
+      "lead_time_days": 3,
+      "critical": 6,
+      "reorder": 5,
+      "mean_shortage_probability": 0.0298
+    },
+    {
+      "stock_cover_days": 21,
+      "lead_time_days": 7,
+      "critical": 9,
+      "reorder": 5,
+      "mean_shortage_probability": 0.0498
+    },
+    {
+      "stock_cover_days": 21,
+      "lead_time_days": 14,
+      "critical": 19,
+      "reorder": 27,
+      "mean_shortage_probability": 0.1092
+    },
+    {
+      "stock_cover_days": 28,
+      "lead_time_days": 3,
+      "critical": 5,
+      "reorder": 3,
+      "mean_shortage_probability": 0.0252
+    },
+    {
+      "stock_cover_days": 28,
+      "lead_time_days": 7,
+      "critical": 9,
+      "reorder": 3,
+      "mean_shortage_probability": 0.0423
+    },
+    {
+      "stock_cover_days": 28,
+      "lead_time_days": 14,
+      "critical": 9,
+      "reorder": 10,
+      "mean_shortage_probability": 0.0629
+    }
+  ],
+  "limitations": [
+    "No stock-on-hand, deliveries or stock-out labels exist in M5. All shortage figures depend on the stated assumptions.",
+    "Zero-sales days may be real zero demand OR an unrecorded stock-out. We cannot tell them apart. Items whose recent sales fell below 20% of their 1-year average are flagged 'sales stopped - possible stock-out already'.",
+    "Only one store (CA_1) and its 200 best-selling items are modelled, to keep it fast.",
+    "Uncertainty uses forecast errors from earlier windows and assumes roughly normal lead-time demand."
+  ],
+  "seconds": 35.4
+}

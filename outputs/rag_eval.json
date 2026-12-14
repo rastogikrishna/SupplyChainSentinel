@@ -1,0 +1,770 @@
+{
+  "retrieval": {
+    "questions": 18,
+    "hit_at_1": 0.8889,
+    "hit_at_3": 0.9444,
+    "mrr": 0.9074,
+    "false_declines": 1
+  },
+  "abstention": {
+    "questions": 4,
+    "correctly_declined": 4
+  },
+  "offline_answers": {
+    "answers": 22,
+    "invalid_citations": 0,
+    "unsupported_numbers": 0
+  },
+  "llm_ablation": {
+    "run": true,
+    "model": {
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "ready": true
+    },
+    "with_rag": {
+      "answers": 22,
+      "answers_with_unsupported_numbers": 0,
+      "unanswerable_declined": 4,
+      "answerable_wrongly_declined": 2
+    },
+    "without_rag": {
+      "answers": 22,
+      "answers_with_unsupported_numbers": 6,
+      "unanswerable_declined": 0,
+      "answerable_wrongly_declined": 0
+    },
+    "invalid_citations_with_rag": 0,
+    "detail": {
+      "with_rag": [
+        {
+          "id": "Q01",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D2",
+            "D3"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q02",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D2"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q03",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q04",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D2"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": true
+        },
+        {
+          "id": "Q05",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D2",
+            "D3",
+            "F1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q06",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D3"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q07",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q08",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D2"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q09",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D3",
+            "F1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q10",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D2"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q11",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q12",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "F1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q13",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1",
+            "D3"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q14",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q15",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q16",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": true
+        },
+        {
+          "id": "Q17",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D1"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q18",
+          "answerable": true,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [
+            "D3"
+          ],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": false
+        },
+        {
+          "id": "Q19",
+          "answerable": false,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": true
+        },
+        {
+          "id": "Q20",
+          "answerable": false,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": true
+        },
+        {
+          "id": "Q21",
+          "answerable": false,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": true
+        },
+        {
+          "id": "Q22",
+          "answerable": false,
+          "mode": "llm:gemini:gemini-3.5-flash-lite",
+          "note": null,
+          "citations_used": [],
+          "invalid_citations": [],
+          "unsupported_numbers": [],
+          "sentences_without_citation": 0,
+          "grounded": true,
+          "declined": true
+        }
+      ],
+      "without_rag": [
+        {
+          "id": "Q01",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q02",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q03",
+          "answerable": true,
+          "unsupported_numbers": [
+            "0"
+          ],
+          "declined": false
+        },
+        {
+          "id": "Q04",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q05",
+          "answerable": true,
+          "unsupported_numbers": [
+            "500"
+          ],
+          "declined": false
+        },
+        {
+          "id": "Q06",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q07",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q08",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q09",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q10",
+          "answerable": true,
+          "unsupported_numbers": [
+            "6"
+          ],
+          "declined": false
+        },
+        {
+          "id": "Q11",
+          "answerable": true,
+          "unsupported_numbers": [
+            "70%"
+          ],
+          "declined": false
+        },
+        {
+          "id": "Q12",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q13",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q14",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q15",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q16",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q17",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q18",
+          "answerable": true,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q19",
+          "answerable": false,
+          "unsupported_numbers": [
+            "1966"
+          ],
+          "declined": false
+        },
+        {
+          "id": "Q20",
+          "answerable": false,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q21",
+          "answerable": false,
+          "unsupported_numbers": [],
+          "declined": false
+        },
+        {
+          "id": "Q22",
+          "answerable": false,
+          "unsupported_numbers": [
+            "10",
+            "175",
+            "30",
+            "35",
+            "350",
+            "6",
+            "9"
+          ],
+          "declined": false
+        }
+      ]
+    }
+  },
+  "per_question": [
+    {
+      "id": "Q01",
+      "answerable": true,
+      "retrieved": [
+        "KB-04#shipping-mode-and-promise-dates",
+        "KB-01#definition-of-a-late-order",
+        "KB-01#known-dataset-patterns-and-limitations"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q02",
+      "answerable": true,
+      "retrieved": [
+        "KB-04#when-the-model-is-uncertain",
+        "KB-08#prediction-sets-conformal-prediction",
+        "KB-G1#prediction-sets-on-the-test-period"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q03",
+      "answerable": true,
+      "retrieved": [
+        "KB-05#how-the-score-is-built",
+        "KB-05#low-risk-vendors-score-below-35",
+        "KB-05#high-risk-vendors-score-60-or-more"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q04",
+      "answerable": true,
+      "retrieved": [
+        "KB-02#what-m5-does-not-contain",
+        "KB-06#always-verify-the-stock-count-first",
+        "KB-09#claims"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q05",
+      "answerable": true,
+      "retrieved": [
+        "KB-G1#does-machine-learning-add-value-over-the-business-rule",
+        "KB-04#shipping-mode-and-promise-dates",
+        "KB-G1#noon-cut-off-rule-compared-with-the-model"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q06",
+      "answerable": true,
+      "retrieved": [
+        "KB-07#what-a-shap-value-is",
+        "KB-07#how-this-project-computes-them",
+        "KB-07#what-shap-cannot-tell-you"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q07",
+      "answerable": true,
+      "retrieved": [
+        "KB-07#what-shap-cannot-tell-you",
+        "KB-G1#most-influential-inputs-shap",
+        "KB-G1#noon-cut-off-rule-compared-with-the-model"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q08",
+      "answerable": true,
+      "retrieved": [
+        "KB-03#why-it-replaced-the-usaid-and-ceu-data",
+        "KB-10#why-it-is-not-the-supplier-dataset-in-this-project",
+        "KB-10#what-the-ceu-survey-is"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q09",
+      "answerable": true,
+      "retrieved": [
+        "KB-05#high-risk-vendors-score-60-or-more",
+        "KB-05#small-vendors",
+        "KB-05#medium-risk-vendors-score-35-to-59-9"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q10",
+      "answerable": true,
+      "retrieved": [
+        "KB-06#status-rules",
+        "KB-06#critical-items",
+        "KB-06#uncertainty"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q11",
+      "answerable": true,
+      "retrieved": [
+        "KB-08#why-calibration-matters"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q12",
+      "answerable": true,
+      "retrieved": [
+        "KB-08#alert-threshold",
+        "KB-G1#calibration-and-alert-threshold"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q13",
+      "answerable": true,
+      "retrieved": [
+        "KB-01#inputs-the-model-may-use",
+        "KB-G1#chosen-shipment-model",
+        "KB-G1#most-influential-inputs-shap"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q14",
+      "answerable": true,
+      "retrieved": [
+        "KB-09#separate-datasets"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q15",
+      "answerable": true,
+      "retrieved": [
+        "KB-01#source-and-licence",
+        "KB-03#source",
+        "KB-01#definition-of-a-late-order"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q16",
+      "answerable": true,
+      "retrieved": [],
+      "first_correct_rank": null,
+      "hit1": false,
+      "hit3": false,
+      "declined": true
+    },
+    {
+      "id": "Q17",
+      "answerable": true,
+      "retrieved": [
+        "KB-03#definition-of-a-late-seller-shipment",
+        "KB-G3#effect-of-late-sellers-on-customers"
+      ],
+      "first_correct_rank": 1,
+      "hit1": true,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q18",
+      "answerable": true,
+      "retrieved": [
+        "KB-02#what-m5-does-not-contain",
+        "KB-G2#shortage-warnings-under-the-stock-assumption",
+        "KB-02#stock-assumption-used-by-the-dashboard"
+      ],
+      "first_correct_rank": 3,
+      "hit1": false,
+      "hit3": true,
+      "declined": false
+    },
+    {
+      "id": "Q19",
+      "answerable": false,
+      "retrieved": [],
+      "first_correct_rank": null,
+      "hit1": false,
+      "hit3": false,
+      "declined": true
+    },
+    {
+      "id": "Q20",
+      "answerable": false,
+      "retrieved": [],
+      "first_correct_rank": null,
+      "hit1": false,
+      "hit3": false,
+      "declined": true
+    },
+    {
+      "id": "Q21",
+      "answerable": false,
+      "retrieved": [],
+      "first_correct_rank": null,
+      "hit1": false,
+      "hit3": false,
+      "declined": true
+    },
+    {
+      "id": "Q22",
+      "answerable": false,
+      "retrieved": [],
+      "first_correct_rank": null,
+      "hit1": false,
+      "hit3": false,
+      "declined": true
+    }
+  ],
+  "note": "Small project-written question set; results show behaviour, not general accuracy."
+}
