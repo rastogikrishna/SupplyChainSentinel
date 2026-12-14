@@ -1,0 +1,17 @@
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+// https://vite.dev/config/
+// Requests to /api are forwarded to the Python backend (FastAPI) on port 8000.
+export default defineConfig({
+  plugins: [
+    tailwindcss(),
+    react()
+  ],
+  server: {
+    proxy: {
+      '/api': 'http://127.0.0.1:8000',
+    },
+  },
+})
