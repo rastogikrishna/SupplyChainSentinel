@@ -1,0 +1,1 @@
+Keeps the uploads folder. Uploaded CSV files are stored here and are not tracked by git.
