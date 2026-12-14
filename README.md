@@ -8,12 +8,17 @@ SupplyChain Sentinel helps logistics and operations teams identify late shipment
 
 ## Screenshots
 
-> Add screenshots after running locally:
->
-> - `Overview` — Executive KPIs, active alerts, and clickable decision drawers
-> - `Shipments` — Scored "Orders to watch" table with risk drivers and SHAP explanations
-> - `Inventory & Suppliers` — Stock cover risk, supplier scorecards, and reorder actions
-> - `Model Lab & Decision Log` — Time-split benchmarks, ROC/PR curves, calibration, and audit trail
+**Overview**: key numbers, module status and the 5-step workflow
+![Overview](docs/overview.png)
+
+**Shipments**: orders ranked by late-delivery risk, with the reasons behind each score
+![Shipments](docs/shipments.png)
+
+**Model Lab**: models compared on a time-based test split against simple baselines
+![Model Lab](docs/model-lab.png)
+
+**Assistant**: answers grounded in the project's own results, with citations
+![Assistant](docs/assistant.png)
 
 ---
 
